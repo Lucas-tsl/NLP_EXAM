@@ -1,0 +1,4 @@
+spacy==3.8.11
+fr-core-news-sm==3.8.0
+python-docx==1.2.0
+langdetect==1.0.9
